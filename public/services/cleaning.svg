@@ -1,0 +1,23 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#083344"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g fill="#ccfbf1" opacity="0.9">
+    <circle cx="250" cy="220" r="26"/>
+    <circle cx="930" cy="180" r="18"/>
+    <circle cx="980" cy="300" r="12"/>
+    <circle cx="180" cy="500" r="20"/>
+  </g>
+  <g fill="none" stroke="#e6fffb" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 560l220-260"/>
+    <path d="M390 470h260"/>
+    <path d="M640 210l120 360"/>
+    <path d="M760 570h120"/>
+    <path d="M760 210h120"/>
+  </g>
+  <text x="90" y="120" fill="#e6fffb" font-size="56" font-family="Arial, sans-serif" font-weight="700">Cleaning</text>
+</svg>

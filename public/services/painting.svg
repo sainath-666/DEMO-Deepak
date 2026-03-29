@@ -1,0 +1,19 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffe4e6" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 520h540"/>
+    <path d="M790 520h150"/>
+    <rect x="450" y="300" width="280" height="160" rx="20"/>
+    <path d="M520 300v-90h140v90"/>
+    <path d="M880 400l120 120"/>
+    <path d="M940 460l120-120"/>
+  </g>
+  <circle cx="940" cy="460" r="30" fill="#ffe4e6"/>
+  <text x="90" y="120" fill="#ffe4e6" font-size="56" font-family="Arial, sans-serif" font-weight="700">Painting</text>
+</svg>
